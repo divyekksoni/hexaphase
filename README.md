@@ -66,7 +66,7 @@ Scrum has ceremonies. Hexaphase has three lightweight rituals:
 |---|---|---|
 | **Hexaphase Session Start** | Every time an AI session begins (the human types the command; the AI also does it automatically) | The AI reads `ai-instructions.md`, then `project-health.md`, then the current phase folder, and confirms the current phase and next task before writing anything. |
 | **Hexaphase Session End** | Every time an AI session ends (typed, or automatically when files changed) | The AI adds an entry to the Session Log in `project-health.md`: what changed, what's next, and any open questions. |
-| **Phase Gate** | When a phase's exit criteria are met | The human reviews the phase deliverables, ticks the gate in `project-health.md`, and the project moves to the next phase. |
+| **Phase Gate** | When a phase's exit criteria are met | The human reviews the phase deliverables and records the outcome in `project-health.md` (approved as-is, approved with changes, or rejected, with one line on what changed). Once approved, the project moves to the next phase. |
 
 ## The Roles
 

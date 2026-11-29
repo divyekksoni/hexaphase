@@ -48,7 +48,7 @@ Run this when the human types **`Hexaphase Session End`**. Also run it before yo
    - open questions for the human
 
    If you already logged this session, update that entry instead of adding a duplicate.
-2. Update "Last updated", the status and the phase gate checklist if anything moved. Never tick a gate yourself; only the human approves gates.
+2. Update "Last updated", the status and the phase gate checklist if anything moved. Never tick a gate yourself; only the human approves gates. When the human approves or rejects a gate, record the outcome they state (As-is, With changes or Rejected) and, in one line, what changed and why.
 3. Reply with the summary and ask whether to commit the changes.
 
 ---
@@ -74,7 +74,7 @@ Never put source code outside `4-Coding/`. Never put planning or design document
 
 ## 6. Rules for the AI
 
-1. **Respect the phase.** Work on the current phase. If you need to change an earlier phase (for example, a requirement turns out to be wrong), say so, update that document, and log it in the Decisions Log.
+1. **Respect the phase.** Work on the current phase. If you need to change an earlier phase (for example, a requirement turns out to be wrong), say so, update that document, and log it in the Decisions Log. Tag each decision's source honestly: `[human]`, `[AI-proposed]` or `[AI-modified]`. If you aren't sure, ask.
 2. **Don't skip gates.** Don't start coding before the Design gate is approved, unless the human explicitly says to (for example, for a prototype or spike). Log that exception.
 3. **Ask, don't assume.** If a requirement is ambiguous, ask one clear question rather than guessing.
 4. **Trace everything.** Reference requirement IDs (for example, `US-03`) in designs, code commits and test cases.
