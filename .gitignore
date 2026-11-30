@@ -1,0 +1,10 @@
+# Generated from template/ by scripts/sync-templates.sh
+packages/npm/template/
+packages/pip/src/hexaphase/template/
+
+# Build output
+*.tgz
+packages/pip/dist/
+packages/pip/build/
+*.egg-info/
+__pycache__/

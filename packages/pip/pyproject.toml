@@ -1,0 +1,30 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "hexaphase"
+version = "1.1.0"
+description = "Hexaphase: a folder-first SDLC framework for AI-assisted software development. 2 files, 6 folders, any AI tool."
+readme = "README.md"
+requires-python = ">=3.8"
+license = "MIT"
+authors = [{name = "Divyek Soni"}]
+keywords = ["hexaphase", "sdlc", "ai", "ai-coding", "vibe-coding", "claude-code", "cursor", "scaffold"]
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Topic :: Software Development",
+]
+
+[project.urls]
+Homepage = "https://github.com/divyekksoni/hexaphase"
+Repository = "https://github.com/divyekksoni/hexaphase"
+
+[project.scripts]
+hexaphase = "hexaphase.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+
+[tool.setuptools.package-data]
+hexaphase = ["template/**/*", "template/**/.*"]

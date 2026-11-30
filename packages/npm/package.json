@@ -1,0 +1,34 @@
+{
+  "name": "hexaphase",
+  "version": "1.1.0",
+  "description": "Hexaphase: a folder-first SDLC framework for AI-assisted software development. 2 files, 6 folders, any AI tool.",
+  "bin": {
+    "hexaphase": "bin/cli.js"
+  },
+  "files": [
+    "bin",
+    "template"
+  ],
+  "keywords": [
+    "hexaphase",
+    "sdlc",
+    "ai",
+    "ai-coding",
+    "vibe-coding",
+    "claude-code",
+    "cursor",
+    "copilot",
+    "scaffold",
+    "template"
+  ],
+  "author": "Divyek Soni",
+  "license": "MIT",
+  "homepage": "https://github.com/divyekksoni/hexaphase",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/divyekksoni/hexaphase.git"
+  },
+  "engines": {
+    "node": ">=16"
+  }
+}

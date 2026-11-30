@@ -6,7 +6,33 @@
 
 Created by **Divyek Soni** · Version 1.0 · 2026
 
-[![Built with Hexaphase](https://img.shields.io/badge/built%20with-Hexaphase-6f42c1)](https://github.com/divyekksoni/hexaphase) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24029073.svg)](https://doi.org/10.5281/zenodo.24029073)
+[![Built with Hexaphase](https://img.shields.io/badge/built%20with-Hexaphase-6f42c1)](https://github.com/divyekksoni/hexaphase) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24029073.svg)](https://doi.org/10.5281/zenodo.24029073) [![npm](https://img.shields.io/npm/v/hexaphase)](https://www.npmjs.com/package/hexaphase) [![PyPI](https://img.shields.io/pypi/v/hexaphase)](https://pypi.org/project/hexaphase/)
+
+---
+
+## Install
+
+Hexaphase is plain Markdown and folders, so it works with **any programming language** and **any AI tool** that can read the files in your project (tested with Claude Code and Gemini CLI). One command creates the structure; existing files are never overwritten.
+
+```bash
+# macOS / Linux
+curl -fsSL https://divyekksoni.github.io/hexaphase/install.sh | sh -s -- my-project
+```
+
+```powershell
+# Windows (PowerShell)
+& ([scriptblock]::Create((irm https://divyekksoni.github.io/hexaphase/install.ps1))) my-project
+```
+
+```bash
+# Or with Node / Python
+npx hexaphase init my-project
+pip install hexaphase && hexaphase init my-project
+```
+
+**Or no command at all:** download `hexaphase-template.zip` from [Releases](https://github.com/divyekksoni/hexaphase/releases), or click **Use this template** on GitHub (this copies the whole framework repo, docs included; keep only the `template/` contents).
+
+Then open the project in your AI tool and say **Hexaphase Session Start**.
 
 ---
 
