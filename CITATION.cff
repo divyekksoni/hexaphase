@@ -5,6 +5,8 @@ type: software
 authors:
   - given-names: Divyek
     family-names: Soni
+    orcid: "https://orcid.org/0009-0005-6924-8658"
+    affiliation: "Independent Researcher"
 version: 1.0.0
 date-released: 2026-11-07
 doi: 10.5281/zenodo.24029073
@@ -23,3 +25,18 @@ keywords:
   - vibe coding
   - software process
   - framework
+preferred-citation:
+  type: article
+  status: preprint
+  title: "Hexaphase: A Folder-First, Tool-Agnostic Lifecycle Framework for AI-Assisted Software Development"
+  authors:
+    - given-names: Divyek
+      family-names: Soni
+      orcid: "https://orcid.org/0009-0005-6924-8658"
+      affiliation: "Independent Researcher"
+  year: 2026
+  month: 12
+  publisher:
+    name: Zenodo
+  doi: 10.5281/zenodo.25124172
+  url: "https://zenodo.org/records/25124172"
