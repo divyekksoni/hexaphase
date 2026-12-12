@@ -4,7 +4,7 @@
 
 *Hexa* (six) + *phase*: six phases, two files, any AI tool.
 
-Created by **Divyek Soni** · Version 1.0 · 2026
+Created by **Divyek Soni** · Version 1.1 · 2026
 
 [![Built with Hexaphase](https://img.shields.io/badge/built%20with-Hexaphase-6f42c1)](https://github.com/divyekksoni/hexaphase) [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24029073.svg)](https://doi.org/10.5281/zenodo.24029073) [![Paper](https://img.shields.io/badge/paper-10.5281%2Fzenodo.25124172-blue)](https://doi.org/10.5281/zenodo.25124172) [![npm](https://img.shields.io/npm/v/hexaphase)](https://www.npmjs.com/package/hexaphase) [![PyPI](https://img.shields.io/pypi/v/hexaphase)](https://pypi.org/project/hexaphase/)
 
