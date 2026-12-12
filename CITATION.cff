@@ -17,6 +17,9 @@ identifiers:
   - type: doi
     value: 10.5281/zenodo.24029074
     description: Version DOI for v1.0.0
+  - type: doi
+    value: 10.5281/zenodo.25125352
+    description: Version DOI for v1.1.0
 repository-code: "https://github.com/divyekksoni/hexaphase"
 license: CC-BY-4.0
 keywords:

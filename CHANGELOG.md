@@ -5,7 +5,7 @@ Hexaphase uses [Semantic Versioning](https://semver.org/): MAJOR for breaking ch
 
 ## [Unreleased]
 
-## [1.1.0] - 2026-12-12
+## [1.1.0] - 2026-12-12 (DOI: 10.5281/zenodo.25125352)
 ### Added
 - One-command installers that copy the same 12-file template and never overwrite existing files: `npx hexaphase init <dir>` (npm), `pip install hexaphase` then `hexaphase init <dir>` (PyPI), and shell (`install.sh`) and PowerShell (`install.ps1`) one-liners that need no Node.js or Python.
 - Phase Gates table: **Outcome** (As-is / With changes / Rejected) and **What changed and why** columns, so the record shows how often the human changes or rejects AI work at each gate.
