@@ -8,6 +8,8 @@ npx hexaphase init my-project
 
 This creates the Hexaphase structure in `my-project/` (or the current folder if you leave the name out). Existing files are never overwritten.
 
+> **Use `npx`, not `npm install`.** Hexaphase is a scaffolding tool, not a library. `npm install hexaphase` (the command in npm's sidebar) only puts it in `node_modules/` and creates no project folders. If you ran it by mistake, undo it with `npm uninstall hexaphase` and then run the `npx` command above.
+
 ```
 my-project/
 ├── ai-instructions.md   ← the rulebook every AI reads first

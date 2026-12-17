@@ -1,6 +1,6 @@
 {
   "name": "hexaphase",
-  "version": "1.1.0",
+  "version": "1.1.1",
   "description": "Hexaphase: a folder-first SDLC framework for AI-assisted software development. 2 files, 6 folders, any AI tool.",
   "bin": {
     "hexaphase": "bin/cli.js"

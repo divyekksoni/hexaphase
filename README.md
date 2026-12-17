@@ -30,6 +30,8 @@ npx hexaphase init my-project
 pip install hexaphase && hexaphase init my-project
 ```
 
+> **Note:** With npm, use `npx hexaphase init`, not `npm install hexaphase`. `npm install` only puts the tool in `node_modules/` and creates no folders.
+
 **Or no command at all:** download `hexaphase-template.zip` from [Releases](https://github.com/divyekksoni/hexaphase/releases), or click **Use this template** on GitHub (this copies the whole framework repo, docs included; keep only the `template/` contents).
 
 Then open the project in your AI tool and say **Hexaphase Session Start**.

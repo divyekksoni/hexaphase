@@ -5,6 +5,10 @@ Hexaphase uses [Semantic Versioning](https://semver.org/): MAJOR for breaking ch
 
 ## [Unreleased]
 
+## [1.1.1] - 2026-12-17
+### Fixed
+- npm and root README: added a note to use `npx hexaphase init`, not `npm install hexaphase` (which only installs into `node_modules/` and creates no folders). npm package only; the PyPI package stays at 1.1.0.
+
 ## [1.1.0] - 2026-12-12 (DOI: 10.5281/zenodo.25125352)
 ### Added
 - One-command installers that copy the same 12-file template and never overwrite existing files: `npx hexaphase init <dir>` (npm), `pip install hexaphase` then `hexaphase init <dir>` (PyPI), and shell (`install.sh`) and PowerShell (`install.ps1`) one-liners that need no Node.js or Python.
